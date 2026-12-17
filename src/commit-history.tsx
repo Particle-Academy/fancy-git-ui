@@ -64,7 +64,7 @@ export function CommitHistory({
                 <Text size="sm" className="!font-medium">
                   {commit.subject}
                 </Text>
-                <Text size="xs" className="!text-zinc-500">
+                <Text size="xs" className="!text-[color:var(--fancy-text-muted,var(--color-zinc-500))]">
                   <code>{commit.shortId}</code> · {commit.authorName}
                 </Text>
               </span>

@@ -44,7 +44,7 @@ export function ReviewList({ value, selectedNumber, onSelectedNumberChange, clas
                   {review.state}
                 </Badge>
               </span>
-              <Text size="xs" className="!text-zinc-500">
+              <Text size="xs" className="!text-[color:var(--fancy-text-muted,var(--color-zinc-500))]">
                 <code>{review.sourceBranch}</code> → <code>{review.targetBranch}</code>
               </Text>
             </button>
