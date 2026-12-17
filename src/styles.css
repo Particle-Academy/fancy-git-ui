@@ -48,7 +48,7 @@
   [data-git-diff] pre { overflow:auto; margin:0; }
   [data-git-diff-line] { display:grid; grid-template-columns:3rem 3rem minmax(max-content,1fr); width:100%; text-align:left; font:inherit; }
   [data-git-diff-line][data-kind="addition"] { background:color-mix(in oklab,#22c55e 16%,transparent); }
-  [data-git-diff-line][data-kind="deletion"] { background:color-mix(in oklab,#ef4444 16%,transparent); }
+  [data-git-diff-line][data-kind="deletion"] { background:color-mix(in oklab,var(--fancy-p-danger-500,#ef4444) 16%,transparent); }
   /* Split mode renders one column per side, so a row carries a single line
      number instead of the unified pair. Previously `split` was a data attribute
      with no styles and no markup behind it — the toggle changed a label. */
@@ -63,7 +63,7 @@
   /* Rejected is not "unreviewed". The old `selectedHunkIds` could not tell
      them apart; the state now can, so the surface shows it. */
   [data-git-hunk][data-hunk-status="accepted"] { box-shadow:inset .1875rem 0 0 #22c55e; }
-  [data-git-hunk][data-hunk-status="rejected"] { box-shadow:inset .1875rem 0 0 #ef4444; opacity:.55; }
+  [data-git-hunk][data-hunk-status="rejected"] { box-shadow:inset .1875rem 0 0 var(--fancy-p-danger-500,#ef4444); opacity:.55; }
   [data-git-diff-partial], [data-git-diff-empty] { margin:0; padding:.5rem .75rem; font-size:.8em; opacity:.7; }
   /* <Form> and the Fancy inputs lay out their own label / control / error, so
      these only set the spacing BETWEEN fields. The per-label grid that used to
