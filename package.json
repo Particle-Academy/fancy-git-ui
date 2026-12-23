@@ -1,6 +1,6 @@
 {
   "name": "@particle-academy/fancy-git-ui",
-  "version": "0.5.0",
+  "version": "0.6.0",
   "description": "Controlled React Git surfaces for the Fancy Dev Kit.",
   "license": "MIT",
   "type": "module",
