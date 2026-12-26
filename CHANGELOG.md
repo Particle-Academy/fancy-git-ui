@@ -10,6 +10,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- **Added lines and accepted hunks read `--fancy-p-success-500`.** They were a fixed green while removed lines and rejected hunks already read the danger scale, so a theme restyled only half of a diff. The fallback is the same green. **What to do:** normally nothing. With no token set every colour is the same, in light and dark. If your app already sets these tokens, look at a diff once after upgrading.
+
 ## [0.6.0] - 2026-12-23
 
 ### Changed
