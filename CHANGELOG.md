@@ -10,6 +10,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.7.1] - 2026-12-29
+
 ### Fixed
 
 - Diff line numbers have padding on both sides in unified and split layouts, with room for five digits. Alignment, colours and markup are unchanged. **What to do:** normally nothing. If your stylesheet overrides the number tracks or `[data-git-line-no]` padding, allow five digits plus the padding on both sides.
