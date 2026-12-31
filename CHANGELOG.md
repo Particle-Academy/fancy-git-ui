@@ -10,6 +10,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.7.2] - 2026-12-31
+
+### Fixed
+
+- `WorkingTree`, `CommitHistory`, `ReviewList`, `RepositoryBrowser` and `DiffViewer` no longer cut off their own end in a column that is shorter than they are. The card used to shrink to the space that was left, so its last rows and the Stage and Unstage buttons could not be reached, not even by scrolling. It keeps its full height now and the column scrolls. **What to do:** normally nothing. If your own stylesheet makes a list inside the card scroll and relies on the card shrinking, give the card `min-height: 0`.
+
 ## [0.7.1] - 2026-12-29
 
 ### Fixed
